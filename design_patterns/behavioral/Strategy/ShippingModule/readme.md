@@ -27,3 +27,8 @@ public double calculate(String carrier, double weight) {
     }
     // Every new carrier requires us to modify THIS file.
 }
+```
+
+![Strategy Pattern](../images/strategy.png)
+
+
